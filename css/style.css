@@ -1,0 +1,409 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Barlow:wght@400;600;700&display=swap');
+
+:root {
+  --amarelo: #FFD600;
+  --amarelo-escuro: #F5C200;
+  --amarelo-claro: #FFF8CC;
+  --preto: #111111;
+  --cinza-escuro: #222222;
+  --cinza: #444444;
+  --cinza-claro: #EEEEEE;
+  --branco: #FFFFFF;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background-color: #F7F7F2;
+  color: var(--cinza-escuro);
+  min-height: 100vh;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  background-color: var(--branco) !important;
+  border-bottom: 3px solid var(--amarelo);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.navbar-brand {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  color: var(--preto) !important;
+  letter-spacing: 2px;
+  padding: 0.8rem 0;
+  text-decoration: none;
+}
+
+.navbar-brand span { color: var(--amarelo); }
+
+.navbar-nav .nav-link {
+  color: var(--cinza) !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 1.1rem 0.85rem !important;
+  border-bottom: 3px solid transparent;
+  letter-spacing: 0.3px;
+  transition: none;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.ativo {
+  color: var(--preto) !important;
+  border-bottom-color: var(--amarelo);
+}
+
+.navbar-toggler { border-color: var(--amarelo); }
+
+/* ========== HERO ========== */
+.hero {
+  background: var(--preto);
+  color: var(--branco);
+  padding: 3.5rem 2rem 2.5rem;
+  text-align: center;
+  border-bottom: 4px solid var(--amarelo);
+}
+
+.hero h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3.2rem;
+  letter-spacing: 4px;
+  color: var(--amarelo);
+  margin-bottom: 0.3rem;
+}
+
+.hero p { font-size: 1rem; color: #aaa; margin: 0; }
+
+/* ========== CARDS MENU INDEX ========== */
+.card-menu {
+  background: var(--branco);
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  padding: 2rem 1.4rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--cinza-escuro);
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  transition: none;
+}
+
+.card-menu:hover {
+  color: var(--cinza-escuro);
+  /* hover amarelo removido a pedido */
+}
+
+.card-menu .icone { font-size: 2.6rem; }
+
+.card-menu h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  color: var(--preto);
+}
+
+.card-menu p { font-size: 0.83rem; color: var(--cinza); margin: 0; }
+
+/* ========== FORM CARD ========== */
+.form-card {
+  background: var(--branco);
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  padding: 2.2rem 2rem;
+  border-top: 4px solid var(--amarelo);
+}
+
+.form-titulo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.9rem;
+  letter-spacing: 2px;
+  color: var(--preto);
+  margin-bottom: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ========== FORM CONTROLS ========== */
+.form-label {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--cinza);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 0.35rem;
+}
+
+.form-control,
+.form-select {
+  border: 2px solid var(--cinza-claro);
+  border-radius: 7px;
+  font-family: 'Barlow', sans-serif;
+  font-size: 0.95rem;
+  color: var(--cinza-escuro);
+  background: #fafafa;
+  padding: 0.65rem 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--amarelo);
+  background: var(--amarelo-claro);
+  box-shadow: none;
+}
+
+textarea.form-control { resize: vertical; min-height: 90px; }
+
+/* ========== BOTÕES ========== */
+.btn {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 7px;
+  letter-spacing: 0.3px;
+  transition: none;
+}
+
+.btn:hover { transform: none !important; }
+
+.btn-primario,
+.btn-primario:hover,
+.btn-primario:focus,
+.btn-primario:active {
+  background: var(--amarelo) !important;
+  color: var(--preto) !important;
+  border: none;
+  box-shadow: none !important;
+}
+
+.btn-secundario,
+.btn-secundario:hover,
+.btn-secundario:focus,
+.btn-secundario:active {
+  background: var(--preto) !important;
+  color: var(--amarelo) !important;
+  border: none;
+  box-shadow: none !important;
+}
+
+.btn-danger-ce,
+.btn-danger-ce:hover,
+.btn-danger-ce:focus,
+.btn-danger-ce:active {
+  background: #EF4444 !important;
+  color: #fff !important;
+  border: none;
+  box-shadow: none !important;
+}
+
+.btn-sm { padding: 0.45rem 1rem; font-size: 0.82rem; }
+
+.btn-bloco {
+  width: 100%;
+  margin-top: 0.8rem;
+  font-size: 1rem;
+  padding: 0.85rem;
+}
+
+/* ========== ALERTAS ========== */
+.alerta {
+  padding: 0.85rem 1.1rem;
+  border-radius: 7px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  display: none;
+}
+
+.alerta.ativo { display: block; }
+.alerta-sucesso { background: #ECFDF5; color: #065F46; border-left: 4px solid #10B981; }
+.alerta-erro { background: #FEF2F2; color: #991B1B; border-left: 4px solid #EF4444; }
+.alerta-aviso { background: var(--amarelo-claro); color: #7A5000; border-left: 4px solid var(--amarelo); }
+
+/* ========== CARDS DE SESSÃO ========== */
+.sessao-card {
+  background: var(--branco);
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  padding: 1.4rem;
+  border-left: 5px solid var(--amarelo);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sessao-card .filme-titulo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: 1px;
+  color: var(--preto);
+}
+
+.sessao-card .badge-ce {
+  display: inline-block;
+  background: var(--amarelo);
+  color: var(--preto);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  margin-right: 0.3rem;
+}
+
+.sessao-card .info-item {
+  font-size: 0.87rem;
+  color: var(--cinza);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.sessao-card .preco {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  color: var(--preto);
+  letter-spacing: 1px;
+}
+
+.sessao-card .sessao-rodape {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sessao-descricao {
+  font-size: 0.85rem;
+  color: var(--cinza);
+  line-height: 1.5;
+  border-left: 3px solid var(--amarelo);
+  padding-left: 0.7rem;
+  margin: 0.3rem 0;
+}
+
+/* ========== CARDS DE FILMES ========== */
+.filme-card {
+  background: var(--branco);
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  padding: 1.5rem;
+  border-top: 4px solid var(--amarelo);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.filme-card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
+.filme-card-titulo { font-family: 'Oswald', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--preto); letter-spacing: 0.5px; }
+.filme-card-meta { display: flex; flex-wrap: wrap; gap: 0.8rem; font-size: 0.83rem; color: var(--cinza); }
+.filme-card-descricao { font-size: 0.88rem; color: #555; line-height: 1.6; border-left: 3px solid var(--amarelo); padding-left: 0.75rem; margin-top: 0.2rem; }
+
+/* ========== CARDS DE SALA ========== */
+.sala-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  padding: 1.4rem;
+  border-top: 4px solid var(--amarelo);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sala-card-titulo { font-family: 'Oswald', sans-serif; font-size: 1.25rem; color: var(--preto); }
+.sala-card-meta { font-size: 0.87rem; color: var(--cinza); display: flex; gap: 1rem; flex-wrap: wrap; }
+
+/* ========== VAZIO ========== */
+.vazio { text-align: center; padding: 3rem 1rem; color: #999; font-size: 0.95rem; }
+.vazio span { display: block; font-size: 2.8rem; margin-bottom: 0.5rem; }
+
+/* ========== MODAL ========== */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1050;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-overlay.ativo { display: flex; }
+
+.modal-box {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+  padding: 2rem 2.2rem;
+  max-width: 400px;
+  width: 92%;
+  border-top: 5px solid #EF4444;
+  text-align: center;
+}
+
+.modal-box .modal-icone { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.modal-box h3 { font-family: 'Oswald', sans-serif; font-size: 1.4rem; color: var(--preto); margin-bottom: 0.5rem; }
+.modal-box p { font-size: 0.92rem; color: var(--cinza); margin-bottom: 1.4rem; line-height: 1.5; }
+.modal-acoes { display: flex; gap: 0.8rem; justify-content: center; }
+
+.modal-aviso {
+  background: #FEF2F2;
+  color: #991B1B;
+  border-left: 4px solid #EF4444;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  font-size: 0.85rem;
+  text-align: left;
+  margin-bottom: 1rem;
+  display: none;
+}
+
+.modal-aviso.visivel { display: block; }
+
+/* ========== FOOTER ========== */
+footer {
+  background: var(--preto);
+  color: #666;
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.82rem;
+  margin-top: 3rem;
+}
+
+footer strong { color: var(--amarelo); }
+
+/* ========== LOGIN ========== */
+.login-bg {
+  background: var(--preto);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  background: var(--branco);
+  border-radius: 10px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+  padding: 2.8rem 2.4rem;
+  width: 100%;
+  max-width: 400px;
+  border-top: 5px solid var(--amarelo);
+}
+
+.login-logo { text-align: center; margin-bottom: 2rem; }
+
+.login-logo h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.6rem;
+  letter-spacing: 3px;
+  color: var(--preto);
+}
+
+.login-logo h1 span { color: var(--amarelo); }
+.login-logo p { font-size: 0.85rem; color: #999; margin-top: 0.2rem; }
